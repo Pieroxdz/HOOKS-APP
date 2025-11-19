@@ -7,6 +7,7 @@ import { TrafficLightWithEffect } from './useEffect/TrafficLightWithEffect'
 import { TrafficLightWithHook } from './useEffect/TrafficLightWithHook'
 import { PokemonPage } from './examples/PokemonPage'
 import FocusScreen from './useRef/FocusScreen'
+import VendingMachine from './examples/VendingMachine'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
@@ -15,6 +16,7 @@ createRoot(document.getElementById('root')!).render(
     {/* <TrafficLightWithEffect /> */}
     {/* <TrafficLightWithHook /> */}
     {/* <PokemonPage /> */}
-    <FocusScreen />
+    {/* <FocusScreen /> */}
+    <VendingMachine />
   </StrictMode>,
 )
